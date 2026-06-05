@@ -1,0 +1,67 @@
+body{
+    background-color: rgb(2, 2, 39);
+
+}
+.container{
+
+    background-color: white;
+    border-radius: 20px;
+    width: 500px;
+    height: 600px;
+    text-align: center;
+    margin-left: 350px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    
+}
+.VOC{
+    background-color: rgb(38, 38, 96);
+    color:white;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 200px;
+    font-size: 14px;
+
+}
+.pro{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+.p{
+    font-size: 20px;
+    color: rgb(38, 38, 96);
+}
+.social a{
+    color: rgb(38, 38, 96);
+    font-size: 30px;
+    text-decoration: none;
+    justify-content: center;
+    gap: 15px;
+    
+}
+.fa-whatsapp{
+    color: #25d366;
+}
+.fa-facebook{
+    color: #3b5998;
+}
+.fa-tiktok{
+    color: #000000,#69c9d0,#ee1d52;
+}
+
+.fa-snapchat{
+    color: #e7f703;
+    
+}
+.hr{
+    border: 0;
+    height: 1px;
+    margin-bottom:20px ;
+    width: 120px;
+    background-color: #e0e0e0;
+}
+p{
+    font-style: italic;
+    
+}
